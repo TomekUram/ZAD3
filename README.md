@@ -1,1 +1,2 @@
-# ZAD3
+# ZAD3Pierwsza propozycja
+.
